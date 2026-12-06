@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--  APP  -->
+    <string name="app_name">Konversi Mata Uang</string>
+
+    <!--  INPUT  -->
+    <string name="amount">Jumlah</string>
+    <string name="from_currency">Dari Mata Uang</string>
+    <string name="to_currency">Ke Mata Uang</string>
+
+    <!--  BUTTON  -->
+    <string name="convert">Konversi</string>
+    <string name="lihat_histori_konversi">Lihat Histori Konversi</string>
+    <string name="hapus_histori">Hapus Histori</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="hapus">Hapus</string>
+
+    <!--  RESULT  -->
+    <string name="hasil_konversi">Hasil Konversi</string>
+
+    <!--  HISTORY  -->
+    <string name="histori_konversi">Riwayat Konversi</string>
+    <string name="belum_ada_histori">Belum ada histori</string>
+    <string name="histori_dihapus">Histori berhasil dihapus</string>
+
+    <!--  DIALOG  -->
+    <string name="konfirmasi_hapus_histori">
+        Apakah Anda yakin ingin menghapus semua histori?
+    </string>
+
+    <string name="edit_catatan">Edit Catatan</string>
+    <string name="input_note">Masukkan catatan</string>
+    <string name="catatan_diperbarui">Catatan berhasil diperbarui</string>
+
+    <!--  ERROR & INFO  -->
+    <string name="input_warning">Masukkan jumlah terlebih dahulu</string>
+    <string name="select_currency">Pilih mata uang terlebih dahulu</string>
+    <string name="invalid_currency">Pilihan mata uang tidak valid</string>
+    <string name="api_failed">Gagal mengambil data dari API</string>
+    <string name="server_error">Gagal terhubung ke server</string>
+    <string name="parse_error">Terjadi kesalahan saat memproses data</string>
+
+    <!--  SNACKBAR  -->
+    <string name="undo">Batalkan</string>
+    <string name="histori_dihapus_satu">Histori dihapus</string>
+
+    <!--  ACCESSIBILITY  -->
+    <string name="edit">Edit</string>
+    <string name="swap_currency">Tukar Mata Uang</string>
+
+</resources>

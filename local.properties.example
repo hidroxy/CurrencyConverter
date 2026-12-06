@@ -1,0 +1,5 @@
+# Salin file ini menjadi local.properties (jangan commit local.properties ke Git)
+# Android Studio akan otomatis menambahkan sdk.dir saat proyek dibuka.
+
+EXCHANGE_RATE_API_KEY=ISI_API_KEY_EXCHANGERATE_ANDA
+FIREBASE_DATABASE_URL=https://NAMA-PROYEK-default-rtdb.asia-southeast1.firebasedatabase.app/

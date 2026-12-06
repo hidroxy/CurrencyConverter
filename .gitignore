@@ -1,0 +1,14 @@
+*.iml
+.gradle/
+/local.properties
+local.properties
+app/google-services.json
+/.idea/
+/build/
+app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+Thumbs.db
+desktop.ini

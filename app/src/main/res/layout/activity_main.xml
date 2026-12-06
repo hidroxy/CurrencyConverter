@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+NOTE:
+File layout ini adalah tampilan utama aplikasi Currency Converter.
+Fungsinya:
+- Menyediakan input jumlah uang
+- Menyediakan dropdown mata uang asal dan tujuan
+- Tombol swap mata uang
+- Tombol konversi
+- Menampilkan hasil konversi
+- Tombol untuk melihat histori konversi
+-->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="?android:colorBackground">
+
+    <!-- INPUT JUMLAH UANG -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/amount">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/edtAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="numberDecimal" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- DROPDOWN MATA UANG ASAL -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="@string/from_currency">
+
+        <AutoCompleteTextView
+            android:id="@+id/spFrom"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- TOMBOL SWAP (TUKAR MATA UANG) -->
+    <FrameLayout
+        android:id="@+id/btnSwap"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_gravity="center"
+        android:layout_marginVertical="12dp">
+
+        <!-- ICON SWAP -->
+        <include layout="@layout/view_swap_icon" />
+    </FrameLayout>
+
+    <!-- DROPDOWN MATA UANG TUJUAN -->
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/to_currency">
+
+        <AutoCompleteTextView
+            android:id="@+id/spTo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- TOMBOL KONVERSI -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnConvert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/convert"
+        app:cornerRadius="24dp" />
+
+    <!-- JUDUL HASIL KONVERSI (DISMBUNYIKAN DI AWAL) -->
+    <TextView
+        android:id="@+id/txtResultTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:gravity="center"
+        android:text="@string/hasil_konversi"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorPrimary"
+        android:visibility="gone" />
+
+    <!-- TEKS HASIL KONVERSI -->
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="$123.00 = $325.06"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="?attr/colorPrimary"
+        android:visibility="gone" />
+
+    <!-- SPACER AGAR TOMBOL HISTORI DI BAWAH -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- TOMBOL LIHAT HISTORI KONVERSI -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnViewHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/lihat_histori_konversi"
+        android:layout_marginTop="12dp"
+        app:cornerRadius="24dp" />
+
+</LinearLayout>
